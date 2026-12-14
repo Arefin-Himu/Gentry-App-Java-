@@ -101,8 +101,9 @@ public class DBSyncActivity extends AppCompatActivity {
                 region = data.getString(12);
                 area = data.getString(13);
                 territory = data.getString(14);
+                // FIX: period was overwritten with the hard-coded id "1000084" (Dec-25), so the
+                // target was always 0. Keep the current period name from login (e.g. "Dec-26").
                 period = data.getString(15);
-                period = "1000084";
                 C_SalesRegion_ID = data.getString(16);
 
             }while(data.moveToNext());
@@ -446,7 +447,9 @@ public class DBSyncActivity extends AppCompatActivity {
 
                 List<NameValuePair> list = new ArrayList<NameValuePair>();
                 list.add(new BasicNameValuePair("name", "opening"));
-                list.add(new BasicNameValuePair("period", period));
+                // The fixed server ignores this value and uses the current period itself.
+                // A numeric id is still sent so a server without the fix keeps answering as before.
+                list.add(new BasicNameValuePair("period", "1000084"));
                 list.add(new BasicNameValuePair("C_SalesRegion_ID", C_SalesRegion_ID));
                 httpPost.setEntity(new UrlEncodedFormEntity(list));
                 HttpResponse httpResponse = httpClient.execute(httpPost);
@@ -1015,7 +1018,16 @@ public class DBSyncActivity extends AppCompatActivity {
             HttpEntity httpEntity = httpResponse.getEntity();
             String s = readResponse(httpResponse);
 
-            if (s.isEmpty() || !s.startsWith("[")) {
+            // FIX: an empty answer means the territory has no Top Ten sales yet this month
+            // (the server query returns no row). That is an amount of 0, not a sync failure.
+            if (s.trim().isEmpty()) {
+                if (databaseHelper.insertIntoTopTen("0")) {
+                    return "Topten Sync Successful";
+                }
+                return "Topten Sync failed";
+            }
+
+            if (!s.startsWith("[")) {
                 res = "TopTen  Not Foundd";
                 return res;
             }

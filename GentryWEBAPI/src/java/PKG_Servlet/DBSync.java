@@ -122,8 +122,10 @@ public class DBSync extends HttpServlet {
                 aList = getSTCUnpaidFromServer(conn,today,customer_id );
                 
             }else if(n.equals("target")){
-                String period = request.getParameter("period");
-               // period = "1000067";
+                // FIX: the app sent a hard-coded period id ("1000084" = Dec-25), but the target
+                // query needs a period NAME ("Dec-26"), so the target was always 0.
+                // Use the current period name from the database, whatever the app sends.
+                String period = getCurrentPeriod(conn)[1];
                 String C_SalesRegion_ID  =  request.getParameter("C_SalesRegion_ID");
                 aList = gettargetFromServer(conn,period,C_SalesRegion_ID);                
             }else if(n.equals("totalcollection")){
@@ -185,7 +187,9 @@ public class DBSync extends HttpServlet {
                 
                 aList = CheckCashInvoiceValidity(conn,ad_user_id, today, bpid);
             }else if(n.equals("opening")){
-                int c_period_id = Integer.parseInt(request.getParameter("period"));
+                // FIX: the app sent a hard-coded period id (1000084 = Dec-25), so the opening dues
+                // were calculated as of Dec 2025. Use the current period id, whatever the app sends.
+                int c_period_id = Integer.parseInt(getCurrentPeriod(conn)[0]);
                 int C_SalesRegion_ID  =  Integer.parseInt(request.getParameter("C_SalesRegion_ID"));
                 
                 aList = getOpeningFromServer(conn,C_SalesRegion_ID, c_period_id);
@@ -1228,6 +1232,22 @@ public class DBSync extends HttpServlet {
         return aList;
     }
     
+    // Current accounting period of Gentry (ad_client_id 1000001): {c_period_id, name}, e.g. {"1000096", "Dec-26"}.
+    // Same period lookup the Login servlet already uses for the period shown on the dashboard.
+    private String[] getCurrentPeriod(Connection conn) throws SQLException {
+        Statement st = conn.createStatement();
+        try {
+            ResultSet rs = st.executeQuery("select c_period_id, name from c_period "
+                    + "where (now()::date between startdate and enddate) and ad_client_id = 1000001");
+            if (!rs.next()) {
+                throw new SQLException("No open period found for today");
+            }
+            return new String[]{rs.getString("c_period_id"), rs.getString("name")};
+        } finally {
+            st.close();
+        }
+    }
+
     private ArrayList gettargetFromServer(Connection conn,String period,String C_SalesRegion_ID) {
         ArrayList aList = new ArrayList();
         try {
@@ -1328,7 +1348,9 @@ public class DBSync extends HttpServlet {
                                // "and (tp.c_bpartner_id = '"+c_bpartner_id+"')\n" +
                                 "and tp.territory_id= any (select C_SalesRegion_ID\n" +
                                 "            from sales_region_mapping ("+C_SalesRegion_ID+"))\n" +
-                                "and tp.dateacct = now()";
+                                // FIX: was "tp.dateacct = now()". dateacct is stored at midnight and now() has
+                                // the current time, so it never matched and Today's Collection was always 0.
+                                "and tp.dateacct::date = current_date";
            
             ResultSet rs = statement1.executeQuery(sql_query);
             
@@ -1615,9 +1637,21 @@ public class DBSync extends HttpServlet {
                 Vector line = new Vector();
                              
                 String topAmount = rs.getString("topAmount");
-                            
+                if (topAmount == null) {
+                    topAmount = "0";
+                }
+
                 line.add(decfor.format(Double.parseDouble(topAmount)));
-                            
+
+                aList.add(line);
+            }
+
+            // FIX: the query uses GROUP BY, so when the territory has no Top Ten sales this month it
+            // returns NO row. The response was then empty and the app showed "Topten Amount Sync failed".
+            // No sales means a Top Ten amount of 0.
+            if (aList.isEmpty()) {
+                Vector line = new Vector();
+                line.add(decfor.format(0));
                 aList.add(line);
             }
         } catch (Exception e) {

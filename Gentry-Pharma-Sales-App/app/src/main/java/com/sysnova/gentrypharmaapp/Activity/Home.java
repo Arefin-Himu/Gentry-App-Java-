@@ -430,7 +430,8 @@ public class Home extends AppCompatActivity {
         today_collectionvw.setText(decfor.format(Double.parseDouble(tod_collection)));
 
         Double collection_achvment = 0.0;
-        if(!t_collection.equals("") ){
+        // FIX: guard against target = 0 (divide by zero showed 0% or a wrong value like -1%)
+        if(!t_collection.equals("") && target != 0){
             collection_achvment = Double.parseDouble(t_collection)/target*100;
         }else{
             collection_achvment = 0.0;
@@ -472,7 +473,8 @@ public class Home extends AppCompatActivity {
         cash_salesvw.setText(decfor.format(Double.parseDouble(cash)));
 
         Double sales_achvment = 0.0;
-        if(!netsalesamt.equals("") ){
+        // FIX: guard against target = 0 (divide by zero)
+        if(!netsalesamt.equals("") && target != 0){
             sales_achvment = Double.parseDouble(netsalesamt)/target*100;
         }else{
             sales_achvment = 0.0;
@@ -483,7 +485,8 @@ public class Home extends AppCompatActivity {
 
         Double toptenpercentage = 0.0;
 
-        if(!netsalesamt.equals("") && !toptenamount.equals("")){
+        // FIX: guard against net sales = 0 (divide by zero)
+        if(!netsalesamt.equals("") && !toptenamount.equals("") && Double.parseDouble(netsalesamt) != 0){
             toptenpercentage = Double.parseDouble(toptenamount)/Double.parseDouble(netsalesamt)*100;
         }else{
             toptenpercentage = 0.0;
