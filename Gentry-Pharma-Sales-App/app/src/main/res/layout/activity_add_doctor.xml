@@ -1,0 +1,851 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".Activity.AddDoctor">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/colorPrimaryDark">
+
+            <TextView
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Doctors"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="@color/white">
+
+            </TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:padding="5dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:text="Basic Information *"
+                android:textColor="@color/appcolor"
+                android:textStyle="bold"
+                android:textSize="12sp">
+            </TextView>
+
+            <EditText
+                android:id="@+id/doctor_name"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:drawablePadding="10dp"
+                android:ems="10"
+                android:background="@drawable/edittext"
+                android:textSize="12sp"
+                android:padding="10dp"
+                android:hint="Enter doctor's name"
+                android:textColor="@color/brac_black"
+                android:textColorHint="#6a7170"
+                android:textColorLink="#6a7170">
+            </EditText>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/border_linearlayout">
+
+                    <TextView
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:text=" Degrees *"
+                        android:textStyle="bold"
+                        android:textColor="@color/bluegrey"
+                        android:textSize="12sp">
+                    </TextView>
+
+                    <LinearLayout
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:weightSum="100">
+
+                        <EditText
+                            android:id="@+id/degree_name"
+                            android:layout_width="0dp"
+                            android:layout_weight="95"
+                            android:layout_height="wrap_content"
+                            android:drawablePadding="10dp"
+                            android:ems="10"
+                            android:layout_marginLeft="5dp"
+                            android:textSize="12sp"
+                            android:padding="10dp"
+                            android:enabled="false"
+                            android:textColor="@color/brac_black"
+                            android:textColorHint="#6a7170"
+                            android:textColorLink="#6a7170">
+                        </EditText>
+
+                        <ImageView
+                            android:id="@+id/degree_dropdown"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/add" >
+                        </ImageView>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/border_linearlayout">
+
+                    <TextView
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:text=" Specialities *"
+                        android:textStyle="bold"
+                        android:textColor="@color/bluegrey"
+                        android:textSize="12sp">
+                    </TextView>
+
+                    <LinearLayout
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:weightSum="100">
+
+                        <EditText
+                            android:id="@+id/speciality_name"
+                            android:layout_width="0dp"
+                            android:layout_weight="95"
+                            android:layout_height="wrap_content"
+                            android:drawablePadding="10dp"
+                            android:ems="10"
+                            android:layout_marginLeft="5dp"
+                            android:textSize="12sp"
+                            android:padding="10dp"
+                            android:enabled="false"
+                            android:textColor="@color/brac_black"
+                            android:textColorHint="#6a7170"
+                            android:textColorLink="#6a7170">
+                        </EditText>
+
+                        <ImageView
+                            android:id="@+id/speciality_dropdown"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/add" >
+                        </ImageView>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Designation *"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/designation_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="100" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Gender *"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/gender_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="100" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginTop="15dp"
+            android:orientation="vertical"
+            android:padding="5dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:text="Address *"
+                android:textColor="@color/appcolor"
+                android:textStyle="bold"
+                android:textSize="12sp">
+            </TextView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Division"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/division_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="100" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" District"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/district_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="100" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Thana"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/thana_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="80" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:weightSum="100"
+                android:orientation="horizontal"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:id="@+id/location_textview"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_margin="5dp"
+                    android:gravity="center_vertical"
+                    android:layout_weight="100"
+                    android:hint="Location"
+                    android:textColor="@color/bluegrey"
+                    android:textSize="14sp"
+                    android:textStyle="bold">
+                </TextView>
+
+                <ImageView
+                    android:id="@+id/location_imageview"
+                    android:layout_width="35dp"
+                    android:layout_height="38dp"
+                    android:src="@drawable/location" >
+                </ImageView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Territory"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/territory_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="80" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Market"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/market_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="80" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Practicing Time *"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/practime_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="80" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Contact No *"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <EditText
+                    android:id="@+id/mobile_no"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:drawablePadding="10dp"
+                    android:ems="10"
+                    android:background="@drawable/edittext"
+                    android:textSize="12sp"
+                    android:padding="10dp"
+                    android:hint="Enter mobile no"
+                    android:textColor="@color/brac_black"
+                    android:textColorHint="#6a7170"
+                    android:textColorLink="#6a7170"
+                    android:inputType="phone">
+                </EditText>
+
+<!--                <com.toptoche.searchablespinnerlibrary.SearchableSpinner-->
+<!--                    android:id="@+id/contacttype_spinner"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:textSize="12sp"-->
+<!--                    android:layout_marginBottom="5dp"-->
+<!--                    android:layout_weight="80" />-->
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:visibility="gone"
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Brand"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:textSize="12sp">
+                </TextView>
+
+                <LinearLayout
+                    android:visibility="gone"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:weightSum="100">
+
+                    <EditText
+                        android:id="@+id/brandedittext"
+                        android:layout_width="0dp"
+                        android:layout_weight="95"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="10dp"
+                        android:ems="10"
+                        android:layout_marginLeft="5dp"
+                        android:textSize="12sp"
+                        android:padding="10dp"
+                        android:enabled="false"
+                        android:textColor="@color/brac_black"
+                        android:textColorHint="#6a7170"
+                        android:textColorLink="#6a7170">
+                    </EditText>
+
+                    <ImageView
+                        android:id="@+id/brand_dropdown"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/add" >
+                    </ImageView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="vertical"
+                    >
+
+                    <TextView
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:text=" No of patient per day"
+                        android:textStyle="bold"
+                        android:textColor="@color/bluegrey"
+                        android:textSize="12sp"
+                        android:inputType="number">
+                    </TextView>
+
+                    <LinearLayout
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:weightSum="100">
+
+                        <EditText
+                            android:id="@+id/noofpatient_edittext"
+                            android:layout_width="0dp"
+                            android:layout_weight="95"
+                            android:layout_height="wrap_content"
+                            android:drawablePadding="10dp"
+                            android:ems="10"
+                            android:hint="0"
+                            android:layout_marginLeft="5dp"
+                            android:textSize="12sp"
+                            android:padding="10dp"
+                            android:inputType="number"
+                            android:textColor="@color/brac_black"
+                            android:textColorHint="#6a7170"
+                            android:textColorLink="#6a7170">
+                        </EditText>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:text=" No of Rx (NPL)"
+                        android:textStyle="bold"
+                        android:textColor="@color/bluegrey"
+                        android:textSize="12sp">
+                    </TextView>
+
+                    <LinearLayout
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:weightSum="100">
+
+                        <EditText
+                            android:id="@+id/noofrx_edittext"
+                            android:layout_width="0dp"
+                            android:layout_weight="95"
+                            android:layout_height="wrap_content"
+                            android:drawablePadding="10dp"
+                            android:ems="10"
+                            android:hint="0"
+                            android:inputType="number"
+                            android:layout_marginLeft="5dp"
+                            android:textSize="12sp"
+                            android:padding="10dp"
+                            android:textColor="@color/brac_black"
+                            android:textColorHint="#6a7170"
+                            android:textColorLink="#6a7170">
+                        </EditText>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:text=" No of Plan Call"
+                        android:textStyle="bold"
+                        android:textColor="@color/bluegrey"
+                        android:textSize="12sp">
+                    </TextView>
+
+                    <LinearLayout
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:weightSum="100">
+
+                        <EditText
+                            android:id="@+id/noofplan_call"
+                            android:layout_width="0dp"
+                            android:layout_weight="95"
+                            android:layout_height="wrap_content"
+                            android:drawablePadding="10dp"
+                            android:ems="10"
+                            android:hint="0"
+                            android:inputType="number"
+                            android:layout_marginLeft="5dp"
+                            android:textSize="12sp"
+                            android:padding="10dp"
+                            android:textColor="@color/brac_black"
+                            android:textColorHint="#6a7170"
+                            android:textColorLink="#6a7170">
+                        </EditText>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Doctor Category"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/doctor_categorty_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="80" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <TextView
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:text=" Tour Type"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:layout_marginBottom="5dp"
+                    android:textSize="12sp">
+                </TextView>
+
+                <com.toptoche.searchablespinnerlibrary.SearchableSpinner
+                    android:id="@+id/tourtype_spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="80" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="vertical"
+                android:background="@drawable/border_linearlayout">
+
+                <LinearLayout
+                    android:weightSum="100"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_weight="90"
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text=" Visiting Card"
+                        android:textStyle="bold"
+                        android:textColor="@color/bluegrey"
+                        android:textSize="12sp">
+                    </TextView>
+
+                    <ImageView
+                        android:layout_weight="10"
+                        android:id="@+id/camera_image"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/ic_camera_foreground" >
+                    </ImageView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center">
+
+                    <ImageView
+                        android:id="@+id/visting_card_imageview"
+                        android:layout_width="350dp"
+                        android:layout_height="250dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintVertical_bias="0.078" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="30dp">
+
+            <Button
+                android:id="@+id/cancel_button"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/dark_ash"
+                android:onClick="cancel"
+                android:padding="10dp"
+                android:text="Cancel"
+                android:textColor="@color/white"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/save_button"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginLeft="30dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/appcolor"
+                android:onClick="callsave"
+                android:padding="10dp"
+                android:text="Save"
+                android:textColor="@color/white"
+                android:textAllCaps="true" />
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>

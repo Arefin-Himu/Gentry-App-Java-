@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.DBSyncActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/colorPrimaryDark">
+
+            <TextView
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Synchronizing ..."
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="@color/white">
+
+            </TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/target_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="Products are Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:visibility="gone"
+                    android:id="@+id/taget_sync_img"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/products_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="Products are Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:visibility="gone"
+                    android:id="@+id/products_sync_img"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/customer_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="Customers are Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/customer_sync_img"
+                    android:visibility="gone"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/tdayorder_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="Today's Order are Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/tdayorder_sync_img"
+                    android:visibility="gone"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/tcollection_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="Total Collection is Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:visibility="gone"
+                    android:id="@+id/tcollection_sync_img"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/topten_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="Top Ten amount is Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:visibility="gone"
+                    android:id="@+id/topten_sync_img"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/netsales_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="NetSales amount is Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:visibility="gone"
+                    android:id="@+id/netsales_sync_img"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_weight=".9"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/dues_sync_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/synccolor"
+                    android:textSize="16sp"
+                    android:text="Total Dues amount is Loading...">
+
+                </TextView>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_weight=".1"
+                android:layout_width="wrap_content"
+                android:layout_marginTop="10sp"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:visibility="gone"
+                    android:id="@+id/dues_sync_img"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/loading">
+
+                </ImageView>
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>

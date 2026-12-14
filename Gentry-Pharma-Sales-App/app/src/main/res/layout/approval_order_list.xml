@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content"
+        android:weightSum="100">
+
+        <TextView
+            android:id="@+id/serial_id"
+            android:layout_width="10dp"
+            android:textSize="14sp"
+            android:layout_height="wrap_content"
+            android:layout_weight="7"
+            android:gravity="center"
+            android:text="SL#"
+            android:textStyle="bold"></TextView>
+
+        <TextView
+            android:id="@+id/sended_date"
+            android:textSize="14sp"
+            android:layout_width="20dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="21"
+            android:gravity="center"
+            android:text=""
+            android:textStyle="bold"></TextView>
+
+        <TextView
+            android:id="@+id/erp_doc"
+            android:textSize="14sp"
+            android:layout_width="25dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="42"
+            android:gravity="center"
+            android:text="erp Document No"
+            android:textStyle="bold"></TextView>
+
+        <TextView
+            android:id="@+id/go_approval"
+            android:layout_width="20dp"
+            android:textSize="14sp"
+            android:layout_height="wrap_content"
+            android:layout_weight="30"
+            android:background="@android:color/background_light"
+            android:gravity="center"
+            android:text="Go and Approve"
+            android:textColor="@color/appcolor"
+            android:textStyle="bold"></TextView>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_margin="5dp"
+        android:background="@color/bluegrey" />
+
+</LinearLayout>

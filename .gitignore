@@ -1,0 +1,30 @@
+# --- Android app (Gentry-Pharma-Sales-App) ---
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/workspace.xml
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# --- Web API (GentryWEBAPI, NetBeans/Ant) ---
+GentryWEBAPI/build/
+GentryWEBAPI/dist/
+GentryWEBAPI/nbproject/private/
+GentryWEBAPI/.idea/
+
+# --- Local tool configs (may hold DB connection strings) ---
+.mcp.json
+.claude/
+.env
+
+# --- OS ---
+.DS_Store
+Thumbs.db

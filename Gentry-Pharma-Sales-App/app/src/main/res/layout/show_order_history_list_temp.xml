@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:id="@+id/productListRow"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="start">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="100"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/documentno_txtvw"
+                    android:text="Document Name"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="40"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:gravity="start">
+                </TextView>
+
+                <TextView
+                    android:text=""
+                    android:layout_marginRight="10dp"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="35"
+                    android:textStyle="bold"
+                    android:gravity="end">
+                </TextView>
+
+                <Button
+                    android:id="@+id/doctsts_textvw"
+                    android:layout_height="30dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="25"
+                    android:text="Not Approved"
+                    android:textSize="12sp"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:clickable="false"></Button>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_gravity="center"
+                    android:padding="5dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/shops">
+                </ImageView>
+
+                <TextView
+                    android:id="@+id/bpname_textvw"
+                    android:text="bpname"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:layout_gravity="center"
+                    android:gravity="start">
+                </TextView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_gravity="center"
+                    android:padding="5dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/location">
+                </ImageView>
+
+                <TextView
+                    android:id="@+id/location_textvw"
+                    android:layout_marginLeft="5dp"
+                    android:text="phone"
+                    android:textColor="@color/bluegrey"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textSize="13sp"
+                    android:layout_gravity="center"
+                    android:gravity="start">
+                </TextView>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="100"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:text="Date :  "
+                    android:textColor="@color/bluegrey"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="10"
+                    android:textSize="13sp"
+                    android:gravity="start">
+                </TextView>
+
+                <TextView
+                    android:id="@+id/date_textvw"
+                    android:text=""
+                    android:textColor="@color/bluegrey"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="68"
+                    android:textSize="13sp"
+                    android:gravity="start">
+                </TextView>
+
+                <TextView
+                    android:id="@+id/grandtotal_textvw"
+                    android:text=""
+                    android:textColor="@color/black"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="25"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:layout_gravity="end"
+                    android:gravity="center">
+                </TextView>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_margin="10dp"
+        android:background="@android:color/white" />
+
+</LinearLayout>

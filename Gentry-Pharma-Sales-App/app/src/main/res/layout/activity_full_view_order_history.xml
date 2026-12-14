@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.FullViewOrderHistory">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/colorPrimaryDark">
+
+            <TextView
+                android:id="@+id/customer_name"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Full View Order"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="@color/white">
+
+            </TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/custom_layout"
+            android:layout_marginTop="15dp"
+            android:paddingTop="15dp"
+            android:paddingBottom="10dp">
+
+            <ImageView
+                android:layout_marginLeft="10dp"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter"
+                android:layout_width="50dp"
+                android:layout_gravity="center"
+                android:layout_height="50dp"
+                android:src="@drawable/shops">
+            </ImageView>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/cus_name_vw"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Customer Name"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorPrimaryDark">
+                </TextView>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:text="Address :  "
+                        android:textColor="@color/colorPrimaryDark"
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="start">
+                    </TextView>
+
+                    <TextView
+                        android:id="@+id/address_textvw"
+                        android:text=""
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:textSize="13sp"
+                        android:gravity="start">
+                    </TextView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:text="Grand Total :  "
+                        android:textColor="@color/colorPrimaryDark"
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:gravity="start">
+                    </TextView>
+
+                    <TextView
+                        android:id="@+id/gtotal_textvw"
+                        android:text=""
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:textSize="13sp"
+                        android:gravity="start">
+                    </TextView>
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="100"
+            android:background="@drawable/custom_layout"
+            android:layout_marginTop="15dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/docno_view"
+                android:layout_width="0dp"
+                android:layout_weight="60"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:gravity="start"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="@color/colorPrimaryDark">
+
+            </TextView>
+
+            <LinearLayout
+                android:id="@+id/detail_textvw"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_weight="40">
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="30"
+                    android:text="Show Details"
+                    android:textSize="14sp"
+                    android:layout_gravity="end"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:gravity="end"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:clickable="false"></TextView>
+
+                <ImageView
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:layout_width="20dp"
+                    android:layout_gravity="center"
+                    android:layout_height="20dp"
+                    android:src="@drawable/dropdown">
+                </ImageView>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/detail_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="#d9e9f8"
+                android:weightSum="100">
+
+                <TextView
+                    android:text="Product name"
+                    android:textColor="@color/black"
+                    android:layout_height="match_parent"
+                    android:layout_width="0dp"
+                    android:layout_weight="30"
+                    android:textSize="12sp"
+                    android:gravity="center">
+                </TextView>
+
+                <TextView
+                    android:text="Rate"
+                    android:textColor="@color/black"
+                    android:layout_height="match_parent"
+                    android:layout_width="0dp"
+                    android:layout_weight="25"
+                    android:textSize="12sp"
+                    android:gravity="center">
+                </TextView>
+
+                <TextView
+                    android:textColor="@color/black"
+                    android:text="Quantity"
+                    android:layout_height="match_parent"
+                    android:layout_width="0dp"
+                    android:layout_weight="20"
+                    android:textSize="12sp"
+                    android:gravity="center">
+                </TextView>
+
+                <TextView
+                    android:text="Price"
+                    android:textColor="@color/black"
+                    android:layout_height="match_parent"
+                    android:layout_width="0dp"
+                    android:layout_weight="25"
+                    android:textSize="12sp"
+                    android:gravity="center">
+                </TextView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="2dp">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/order_product_list_recyclerview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                </androidx.recyclerview.widget.RecyclerView>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_margin="5dp"
+            android:background="@color/grey" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="100">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="50"
+                android:text="Sub Total"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="5"
+                android:text=":"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:id="@+id/totaltkamtvw"
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="30"
+                android:text=""
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:layout_marginRight="5dp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="100">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="50"
+                android:text="Vat"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="5"
+                android:text=":"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="30"
+                android:text="0.0"
+                android:textSize="14sp"
+                android:layout_marginRight="5dp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="100">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="50"
+                android:text="Discount"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="5"
+                android:text=":"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:id="@+id/discountamtvw"
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="30"
+                android:text=""
+                android:textSize="14sp"
+                android:layout_marginRight="5dp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="100">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="50"
+                android:text="Gross Total"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="5"
+                android:text=":"
+                android:textSize="14sp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+
+            <TextView
+                android:id="@+id/grosstotalamtvw"
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="30"
+                android:text=""
+                android:textSize="14sp"
+                android:layout_marginRight="5dp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="end"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_marginTop="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="100">
+
+            <TextView
+                android:id="@+id/docstatusvw"
+                android:layout_height="wrap_content"
+                android:layout_width="0dp"
+                android:layout_weight="30"
+                android:text=""
+                android:textSize="14sp"
+                android:layout_marginRight="5dp"
+                android:layout_gravity="end"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:gravity="center"
+                android:textColor="@color/colorPrimaryDark"
+                android:clickable="false"></TextView>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

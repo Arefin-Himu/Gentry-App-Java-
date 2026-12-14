@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Gentry Pharmaceuticals Ltd.</string>
+    <string name="app_version">Version : 4.0</string>
+    <string name="splash_screeen_string">Gentry Pharmaceuticals Ltd.</string>
+    <string name="sysnova">Powered By Sysnova Information Systems Limited</string>
+    <string-array name="Degrees">
+        <item>MBBS</item>
+        <item>BDS</item>
+        <item>BUMS</item>
+        <item>BHMS</item>
+        <item>BYNS</item>
+        <item>FCPS</item>
+    </string-array>
+    <string-array name="Specialities">
+        <item>Internal medicine</item>
+        <item>Urology</item>
+        <item>Obstetrics and gynaecology</item>
+        <item>Dermatology</item>
+        <item>Neurology</item>
+        <item>Gastroenterology</item>
+    </string-array>
+    <string-array name="Designations">
+        <item></item>
+        <item>General practitioner</item>
+        <item>Medical Director</item>
+        <item>Intern</item>
+        <item>Pediatrician</item>
+        <item>Emergency medicine</item>
+        <item>Thana Health Officer(THO)</item>
+        <item>Consultant</item>
+        <item>Assistant Professor</item>
+        <item>Assistant Surgeon</item>
+    </string-array>
+    <string-array name="Gender">
+        <item></item>
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+    <string-array name="Divisions">
+        <item></item>
+        <item>Dhaka</item>
+        <item>Rajshahi</item>
+        <item>Chittagong</item>
+        <item>Barisal</item>
+        <item>Cumilla</item>
+    </string-array>
+    <string-array name="Practice_Time">
+        <item></item>
+        <item>Morning</item>
+        <item>Evening</item>
+        <item>Both</item>
+    </string-array>
+
+    <string-array name="Program_Type">
+        <item></item>
+        <item>Green Star</item>
+        <item>Blue Star</item>
+        <item>Pink Star</item>
+        <item>Red Star</item>
+    </string-array>
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activity.Login">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <ImageView
+            android:layout_width="300dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@drawable/pharma_logo">
+
+        </ImageView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingRight="20dp"
+            android:paddingLeft="20dp">
+
+            <EditText
+
+                android:padding="10dp"
+                android:id="@+id/employeeID_editText"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/logo"
+                android:layout_marginTop="50dp"
+                android:drawableLeft="@drawable/account"
+                android:drawablePadding="10dp"
+                android:ems="10"
+                android:hint="User Name"
+                android:textColor="@color/brac_black"
+                android:textColorHint="#555757"
+                android:textColorLink="#6a7170" />
+
+            <EditText
+
+                android:padding="10dp"
+                android:id="@+id/password_editText"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/employeeID_editText"
+                android:layout_marginTop="20dp"
+                android:drawableLeft="@drawable/key"
+                android:drawablePadding="10dp"
+                android:ems="10"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:textColor="@color/brac_black"
+                android:textColorHint="#555757"
+                android:textColorLink="#6a7170" />
+<!--            android:background="@drawable/edittext"-->
+            <CheckBox
+                android:id="@+id/remember_checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:buttonTint="@color/gentry_blue"
+                android:shadowColor="@color/gentry_blue"
+                android:text="Remember me"
+                android:textStyle="bold"
+                android:textColor="@color/gentry_blue" />
+
+            <Button
+                android:id="@+id/login_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                android:backgroundTint="@color/bluegrey"
+                android:padding="20dp"
+                android:text="LOGIN"
+                android:textColor="@color/white"></Button>
+
+            <LinearLayout
+                xmlns:android="http://schemas.android.com/apk/res/android"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/app_version"
+                    android:textStyle="bold"
+                    android:textColor="@color/gentry_blue"
+                    android:textSize="12sp"></TextView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:text="@string/sysnova"
+                    android:textStyle="bold"
+                    android:textColor="@color/bluegrey"
+                    android:textSize="12sp"></TextView>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

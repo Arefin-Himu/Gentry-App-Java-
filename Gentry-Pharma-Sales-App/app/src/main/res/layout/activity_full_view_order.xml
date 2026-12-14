@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.FullViewOrder">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/white"
+        tools:context="Activity.FullViewOrder">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:background="#ffffff">
+
+                <TextView
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="center"
+                    android:layout_marginTop="20dp"
+                    android:id="@+id/header_textView"
+                    android:text="Order View Panel"
+                    android:textSize="25sp"
+                    android:backgroundTint="@android:color/holo_blue_bright"
+                    android:textColor="@color/appcolor"
+                    android:gravity="center_horizontal"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp"
+                    android:id="@+id/chemistDetails_textView"
+                    android:text=""
+                    android:gravity="center_horizontal" />
+
+                <LinearLayout
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".35"
+                        android:text="Customer's Code"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".05"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/customer_code_vw"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".6"
+                        android:text=""
+                        android:gravity="top"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:id="@+id/linear_layout"
+                    android:layout_marginTop="10dp"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".35"
+                        android:text="Customer's Name"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"
+                        />
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".05"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/party_name_approval"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".6"
+                        android:text=""
+                        android:gravity="top"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:weightSum="1"
+                    >
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight=".35"
+                        android:layout_height="wrap_content"
+                        android:text="Address"
+                        android:backgroundTint="@android:color/holo_blue_bright"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"
+                        />
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".05"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+                    <TextView
+                        android:id="@+id/address_approval"
+                        android:layout_width="0dp"
+                        android:layout_weight=".6"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:backgroundTint="@color/black"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight=".35"
+                        android:layout_height="wrap_content"
+                        android:text="Delivery Date"
+                        android:backgroundTint="@android:color/holo_blue_bright"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".05"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/delivery_date_vw"
+                        android:layout_width="0dp"
+                        android:layout_weight=".6"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:backgroundTint="@android:color/holo_blue_bright"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".35"
+                        android:backgroundTint="@android:color/holo_blue_bright"
+                        android:text="Document No"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".05"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/documentno_vw"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".6"
+                        android:text=""
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".35"
+                        android:backgroundTint="@android:color/holo_blue_bright"
+                        android:text="Payment Type"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".05"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/paymenttype_vw"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".6"
+                        android:text=""
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:paddingLeft="5dp"
+                    android:paddingRight="5dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="@color/appcolor"
+                    android:weightSum="100">
+
+                    <TextView
+                        android:text="Product"
+                        android:textColor="@color/white"
+                        android:layout_height="match_parent"
+                        android:layout_width="0dp"
+                        android:layout_weight="18"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:gravity="center">
+                    </TextView>
+
+                    <TextView
+                        android:textStyle="bold"
+                        android:text="TP"
+                        android:textColor="@color/white"
+                        android:layout_height="match_parent"
+                        android:layout_width="0dp"
+                        android:layout_weight="17"
+                        android:textSize="10sp"
+                        android:gravity="center">
+                    </TextView>
+
+                    <TextView
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:text="Qty"
+                        android:layout_height="match_parent"
+                        android:layout_width="0dp"
+                        android:layout_weight="16"
+                        android:textSize="10sp"
+                        android:gravity="center">
+                    </TextView>
+
+                    <TextView
+                        android:textStyle="bold"
+                        android:text="Bonus"
+                        android:textColor="@color/white"
+                        android:layout_height="match_parent"
+                        android:layout_width="0dp"
+                        android:layout_weight="12"
+                        android:textSize="10sp"
+                        android:gravity="center">
+                    </TextView>
+
+                    <TextView
+                        android:textStyle="bold"
+                        android:text="T.TP"
+                        android:textColor="@color/white"
+                        android:layout_height="match_parent"
+                        android:layout_width="0dp"
+                        android:layout_weight="18"
+                        android:textSize="10sp"
+                        android:gravity="center">
+                    </TextView>
+
+                    <TextView
+                        android:textStyle="bold"
+                        android:text="T.TP+VAT"
+                        android:textColor="@color/white"
+                        android:layout_height="match_parent"
+                        android:layout_width="0dp"
+                        android:layout_weight="19"
+                        android:textSize="10sp"
+                        android:gravity="center">
+                    </TextView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="2dp">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/order_product_list_recyclerview"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </androidx.recyclerview.widget.RecyclerView>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_margin="5dp"
+                    android:background="@color/grey" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="100">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="40"
+                        android:text="Total"
+                        android:textSize="12sp"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        >
+                    </TextView>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="20"
+                        android:textAllCaps="true"
+                        android:textStyle="bold"
+                        android:gravity="center">
+                    </TextView>
+                    <TextView
+                        android:id="@+id/total_price"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="20"
+                        android:text="TTP"
+                        android:textSize="12sp"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"
+                        android:gravity="center">
+                    </TextView>
+
+                   <TextView
+                       android:textSize="12sp"
+                       android:id="@+id/totalpricewithvat"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="20"
+                       android:text="ttp+vat"
+                       android:textColor="@color/appcolor"
+                       android:textAllCaps="true"
+                       android:textStyle="bold"
+                       android:gravity="center">
+                    </TextView>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_weight="100"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/discount_text"
+                        android:layout_weight="45"
+                        android:layout_width="0dp"
+                        android:text="Discount"
+                        android:visibility="gone"
+                        android:textColor="@color/appcolor"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:layout_height="wrap_content">
+                    </TextView>
+
+                    <TextView
+                        android:id="@+id/discount_amt"
+                        android:visibility="gone"
+                        android:layout_weight="55"
+                        android:layout_width="0dp"
+                        android:text="0.0"
+                        android:layout_marginRight="10dp"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/appcolor"
+                        android:gravity="end"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_margin="5dp"
+                    android:background="@color/grey" />
+
+                <LinearLayout
+                    android:layout_marginTop="5dp"
+
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_weight="100"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/grand_total"
+                        android:layout_weight="40"
+                        android:layout_width="0dp"
+                        android:text="Grand Total"
+                        android:textColor="@color/appcolor"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:layout_height="wrap_content">
+                    </TextView>
+
+                    <TextView
+                        android:id="@+id/grand_total_amt"
+                        android:layout_weight="45"
+                        android:layout_width="0dp"
+                        android:text="0.0"
+                        android:layout_marginRight="10dp"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/appcolor"
+                        android:gravity="end"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="20dp"
+                    android:weightSum="100">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="35"
+                        android:layout_height="wrap_content"
+                        android:text="Amount in Words"
+                        android:textStyle="bold"
+                        android:textColor="@color/appcolor" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="5"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/quantity_words_bags"
+                        android:layout_width="0dp"
+                        android:layout_weight="60"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textColor="@color/black"
+                        />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp"
+                    android:weightSum="100"
+                    >
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="35"
+                        android:layout_height="wrap_content"
+                        android:text="Remarks"
+                        android:textStyle="bold"
+                        android:textColor="@color/appcolor" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="5"
+                        android:text=":"
+                        android:gravity="top"
+                        android:textColor="@color/appcolor"
+                        android:textStyle="bold"/>
+                    <TextView
+                        android:id="@+id/remarks_txtview"
+                        android:layout_width="0dp"
+                        android:layout_weight="60"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textStyle="bold"
+                        android:textColor="@android:color/black"
+                        />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:id="@+id/linear_layout0"
+                    android:layout_marginTop="35dp">
+
+                    <Button
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".4"
+                        android:id="@+id/cancel_order"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/red"
+                        android:text="Delete Order" />
+
+                    <Button
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight=".4"
+                        android:layout_marginRight="10dp"
+                        android:id="@+id/submit_order"
+                        android:textColor="@color/white"
+                        android:layout_marginLeft="10dp"
+                        android:backgroundTint="@color/appcolor"
+                        android:text="Submit Order" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    >
+                    <TextView
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/blank_text"
+                        android:layout_marginTop="20dp"
+                        android:enabled="false"
+                        />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</ScrollView>

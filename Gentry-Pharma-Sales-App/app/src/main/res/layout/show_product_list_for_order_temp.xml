@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:id="@+id/productListfororderRow"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:weightSum="100"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/product_name"
+            android:text="product"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="18"
+            android:textSize="11sp"
+            android:gravity="center">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/unit_price"
+            android:text="unitprice"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="16"
+            android:textSize="11sp"
+            android:gravity="center">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/qty_text"
+            android:text="0"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="14"
+            android:textSize="11sp"
+            android:gravity="center">
+        </TextView>
+
+<!--        <EditText-->
+<!--            android:id="@+id/qty_text"-->
+<!--            android:hint="QTY"-->
+<!--            android:textColor="@color/black"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_weight="12"-->
+<!--            android:inputType="number"-->
+<!--            android:textSize="11sp"-->
+<!--            android:gravity="center">-->
+<!--        </EditText>-->
+
+        <TextView
+            android:id="@+id/bonus_text"
+            android:text="0.0"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="10"
+            android:textSize="11sp"
+            android:gravity="center">
+        </TextView>
+
+        <TextView
+            android:id="@+id/amount_text"
+            android:text="0.0"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="19"
+            android:textSize="11sp"
+            android:gravity="center">
+        </TextView>
+
+        <TextView
+            android:id="@+id/ttpvat_text"
+            android:text="0.0"
+            android:textColor="@color/black"
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="20"
+            android:textSize="11sp"
+            android:gravity="center">
+        </TextView>
+
+        <ImageView
+            android:id="@+id/product_delete_img"
+            android:layout_width="15dp"
+            android:layout_height="20dp"
+            android:layout_weight="3"
+            android:adjustViewBounds="true"
+            android:scaleType="fitEnd"
+            android:paddingRight="5dp"
+            android:src="@drawable/close">
+
+        </ImageView>
+
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_margin="10dp"
+        android:background="@android:color/white" />
+
+</LinearLayout>

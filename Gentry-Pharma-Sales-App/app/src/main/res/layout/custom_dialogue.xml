@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:gravity="center"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/qtyedittext"
+        android:layout_width="200dp"
+        android:gravity="center"
+        android:layout_height="wrap_content"
+        android:hint="Enter product qty"
+        android:textColor="@color/black"
+        android:inputType="number"
+        android:backgroundTint="@color/appcolor">
+
+    </EditText>
+
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_below="@+id/qtyedittext"
+        android:layout_marginTop="15dp"
+        android:layout_alignEnd="@id/qtyedittext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:text="Cancel"
+            android:background="@color/white"
+            android:textColor="@color/red"
+            android:textStyle="bold"
+            android:layout_marginRight="20dp"
+            android:textAllCaps="false"
+            android:layout_width="wrap_content"
+            android:id="@+id/cancelbtn"
+            android:layout_height="wrap_content">
+
+        </Button>
+
+        <Button
+            android:id="@+id/donebtn"
+            android:text="Done"
+            android:background="@color/white"
+            android:textColor="@color/appcolor"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+        </Button>
+    </LinearLayout>
+
+</RelativeLayout>
