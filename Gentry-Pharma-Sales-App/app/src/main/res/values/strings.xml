@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Gentry Pharmaceuticals Ltd.</string>
-    <string name="app_version">Version : 4.0</string>
+    <string name="app_version">Version : 4.2</string>
     <string name="splash_screeen_string">Gentry Pharmaceuticals Ltd.</string>
     <string name="sysnova">Powered By Sysnova Information Systems Limited</string>
     <string-array name="Degrees">

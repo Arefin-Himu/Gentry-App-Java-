@@ -112,6 +112,14 @@ public class DBSyncActivity extends AppCompatActivity {
         GetTarget();
     }
 
+    private static final String DUES_PREFS = "duesPrefs";
+    private static final String DUES_KEY = "totalDuesFor";
+
+    // Territory and month that the stored Total Dues belongs to, e.g. "1000032|Dec-26".
+    private String duesKey() {
+        return C_SalesRegion_ID + "|" + period;
+    }
+
     public void GetTarget(){
         AsyncTarget task = new AsyncTarget();
         task.execute();
@@ -414,7 +422,13 @@ public class DBSyncActivity extends AppCompatActivity {
                     hasData = true;
                 }
 
-                if (today.getDayOfMonth() == 1 || !hasData) {
+                // FIX: the stored Total Dues was kept when another user logged in on the same
+                // phone, or when a new month began and the app was not opened on the 1st.
+                // Fetch it again when the territory or the month differs from the stored one.
+                String storedDuesKey = getSharedPreferences(DUES_PREFS, MODE_PRIVATE).getString(DUES_KEY, "");
+                boolean sameTerritoryAndMonth = storedDuesKey.equals(duesKey());
+
+                if (today.getDayOfMonth() == 1 || !hasData || !sameTerritoryAndMonth) {
                     weeklycollectionsync();
                 }else{
                     finish();
@@ -485,6 +499,8 @@ public class DBSyncActivity extends AppCompatActivity {
 
                 if (res) {
                     result = "opening Sync Successful";
+                    // Remember which territory and month this Total Dues belongs to.
+                    getSharedPreferences(DUES_PREFS, MODE_PRIVATE).edit().putString(DUES_KEY, duesKey()).apply();
                 }else{
                     result = "opening Sync failed";
                 }
